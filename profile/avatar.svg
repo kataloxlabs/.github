@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Katalox Labs Emblem">
+  <defs>
+    <clipPath id="inner-hex">
+      <polygon points="512,158 819,335 819,689 512,866 205,689 205,335" />
+    </clipPath>
+  </defs>
+
+  <!-- Square ivory background -->
+  <rect width="1024" height="1024" fill="#faf7f2" />
+
+  <!-- Internal mitered "K" geometry clipped to inner hexagon -->
+  <g clip-path="url(#inner-hex)">
+    <!-- Upper-left vertical stem -->
+    <polygon points="318,342 438,272 438,486 318,596" fill="#1e151b" />
+
+    <!-- Lower-left vertical stem -->
+    <polygon points="318,720 438,610 438,850 318,850" fill="#1e151b" />
+
+    <!-- Upper-right dark diagonal leg -->
+    <polygon points="448,500 676,222 738,258 494,544" fill="#1e151b" />
+
+    <!-- Lower-right dark diagonal leg -->
+    <polygon points="454,582 520,526 720,766 648,808" fill="#1e151b" />
+
+    <!-- Cream-gold sapwood main diagonal arm -->
+    <polygon points="318,622 720,254 768,282 318,728" fill="#e6cfa8" />
+
+    <!-- Cream-gold sapwood lower-right mitered arm -->
+    <polygon points="502,528 538,494 748,742 706,766" fill="#e6cfa8" />
+
+    <!-- Warm bronze inner chevron accent (clean mitered V polygon) -->
+    <polygon points="768,282 794,297 568,506 774,728 748,742 532,506" fill="#b8875a" />
+  </g>
+
+  <!-- Outer hexagonal frame -->
+  <polygon
+    points="512,126 846,319 846,705 512,898 178,705 178,319"
+    fill="none"
+    stroke="#1e151b"
+    stroke-width="64"
+    stroke-linejoin="miter"
+  />
+</svg>
